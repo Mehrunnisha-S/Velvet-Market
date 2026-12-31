@@ -32,6 +32,10 @@ The website includes four main categories:
 
 --> Easy navigation between categories.
 
+#LIVE WEBSITE LINK
+
+https://velvet-market.bolt.host
+
 #TECHNOLOGIES USED
 
 1.HTML ==> Used for the structure and content of the website.
